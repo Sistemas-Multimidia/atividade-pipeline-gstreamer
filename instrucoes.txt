@@ -1,0 +1,31 @@
+Instruções
+
+Objetivo da atividade: desenvolver, em C ou C++, uma aplicação utilizando GStreamer que construa e execute uma pipeline multimídia, relacionando a solução aos conceitos estudados na disciplina.
+
+Proposta: em grupos, desenvolvam uma aplicação capaz de gerar ou receber uma fonte de mídia, processá-la e apresentar uma saída funcional. A definição da arquitetura da pipeline e a escolha dos elementos GStreamer deverão ser pesquisadas e justificadas pelo próprio grupo.
+
+A solução deverá atender aos seguintes requisitos:
+
+* utilizar GStreamer integrado a C ou C++;
+* possuir pelo menos uma fonte de mídia;
+* utilizar elementos intermediários para processamento ou transformação da mídia;
+* possuir uma saída, como reprodução ou geração de arquivo;
+* modificar pelo menos duas características da mídia, relacionadas aos conteúdos estudados, como resolução, FPS, formato de representação, canais de cor ou propriedades de áudio;
+* permitir observar alguma diferença entre a mídia antes e depois do processamento;
+* funcionar em Windows ou Linux, conforme o ambiente utilizado pelo grupo.
+
+Não será fornecida uma pipeline pronta. O grupo deverá pesquisar a documentação do GStreamer, identificar os elementos necessários e construir sua própria solução.
+
+Apresentação da solução
+
+Ao final da atividade, o grupo deverá demonstrar a aplicação funcionando e explicar o funcionamento da pipeline.
+
+A avaliação deverá considerar principalmente funcionamento da solução, coerência da pipeline, domínio dos conceitos e capacidade do grupo de explicar e justificar suas decisões técnicas.
+
+Links para os tutoriais recomendados:
+
+* Basic Tutorial 1 - Hello World - https://gstreamer.freedesktop.org/documentation/tutorials/basic/hello-world.html
+* Basic Tutorial 3 - Dynamic Pipelines - https://gstreamer.freedesktop.org/documentation/tutorials/basic/dynamic-pipelines.html
+* Basic Tutorial 6 - Media Formats and Pad Capabilities - https://gstreamer.freedesktop.org/documentation/tutorials/basic/media-formats-and-pad-capabilities.html
+* Basic Tutorial 10 - GStreamer Tools - https://gstreamer.freedesktop.org/documentation/tutorials/basic/gstreamer-tools.html
+* Basic Tutorial 2 - GStreamer Concepts - https://gstreamer.freedesktop.org/documentation/tutorials/basic/concepts.html
